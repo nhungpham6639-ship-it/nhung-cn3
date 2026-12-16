@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8b1538">
+  <meta name="description" content="Danh thiếp điện tử của PHẠM THỊ HÔNG NHUNG – VietinBank CN3 TP.HCM">
+  <title>PHẠM THỊ HÔNG NHUNG | Danh thiếp điện tử</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 28px 16px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(145deg, #f8f1f3, #eef2f7);
+      color: #20242b;
+    }
+    .card {
+      width: 100%; max-width: 520px; overflow: hidden;
+      background: #fff; border-radius: 22px;
+      box-shadow: 0 14px 45px rgba(30, 35, 50, .13);
+    }
+    .top {
+      padding: 34px 24px 28px; text-align: center; color: white;
+      background: linear-gradient(135deg, #75112e, #a51d46);
+    }
+    .monogram {
+      width: 82px; height: 82px; margin: 0 auto 16px;
+      border: 2px solid rgba(255,255,255,.8); border-radius: 50%;
+      display: grid; place-items: center; font-size: 27px; font-weight: 700;
+      background: rgba(255,255,255,.13);
+    }
+    h1 { margin: 0; font-size: 23px; letter-spacing: .3px; }
+    .role { margin: 10px 0 4px; font-size: 16px; font-weight: 700; }
+    .org { margin: 0; font-size: 14px; opacity: .92; }
+    .details { padding: 25px 24px 10px; }
+    .item { display: flex; gap: 14px; align-items: flex-start; padding: 13px 0; border-bottom: 1px solid #edf0f3; }
+    .item:last-child { border-bottom: 0; }
+    .ico { width: 38px; height: 38px; flex: 0 0 38px; border-radius: 12px; display: grid; place-items: center; background: #f8eaf0; color: #8b1538; font-size: 18px; }
+    .label { color: #77808c; font-size: 12px; margin-bottom: 4px; }
+    .value { font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
+    a { color: #8b1538; text-decoration: none; }
+    .actions { padding: 8px 24px 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .btn { display: block; text-align: center; padding: 14px 10px; border-radius: 12px; font-weight: 700; font-size: 14px; background: #8b1538; color: #fff; }
+    .btn.secondary { color: #8b1538; background: #f8eaf0; }
+    footer { text-align: center; padding: 0 20px 22px; color: #8a929d; font-size: 11px; }
+    @media (max-width: 360px) { h1 { font-size: 20px; } .actions { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <header class="top">
+      <div class="monogram">NH</div>
+      <h1>PHẠM THỊ HÔNG NHUNG</h1>
+      <p class="role">PPGD ĐÔ THÀNH</p>
+      <p class="org">VIETINBANK – CHI NHÁNH 3 TP.HCM</p>
+    </header>
+    <section class="details" aria-label="Thông tin liên hệ">
+      <div class="item"><div class="ico">☎</div><div><div class="label">ĐIỆN THOẠI</div><div class="value"><a href="tel:+84989546639">0989 546 639</a></div></div></div>
+      <div class="item"><div class="ico">✉</div><div><div class="label">EMAIL</div><div class="value"><a href="mailto:pth.nhung@vietinbank.vn">pth.nhung@vietinbank.vn</a></div></div></div>
+      <div class="item"><div class="ico">⌖</div><div><div class="label">ĐỊA CHỈ</div><div class="value">464 Lê Văn Sỹ, Phường Nhiêu Lộc, TP.HCM</div></div></div>
+    </section>
+    <section class="actions">
+      <a class="btn" href="tel:+84989546639">Gọi điện</a>
+      <a class="btn secondary" href="mailto:pth.nhung@vietinbank.vn">Gửi email</a>
+      <a class="btn secondary" href="./contact.vcf" download="Pham-Thi-Hong-Nhung.vcf" style="grid-column:1/-1">＋ Lưu vào danh bạ</a>
+    </section>
+    <footer>Danh thiếp điện tử • Có thể mở bằng trình duyệt trên điện thoại</footer>
+  </main>
+</body>
+</html>
