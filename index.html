@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#8b1538">
+  <meta name="theme-color" content="#07549A">
   <meta name="description" content="Danh thiếp điện tử của PHẠM THỊ HÔNG NHUNG – VietinBank CN3 TP.HCM">
   <title>PHẠM THỊ HÔNG NHUNG | Danh thiếp điện tử</title>
   <style>
@@ -12,48 +12,54 @@
       margin: 0; min-height: 100vh; padding: 28px 16px;
       display: flex; align-items: center; justify-content: center;
       font-family: Arial, Helvetica, sans-serif;
-      background: linear-gradient(145deg, #f8f1f3, #eef2f7);
+      background: linear-gradient(145deg, #eaf4fb, #d8eafa);
       color: #20242b;
     }
     .card {
       width: 100%; max-width: 520px; overflow: hidden;
-      background: #fff; border-radius: 22px;
-      box-shadow: 0 14px 45px rgba(30, 35, 50, .13);
+      background: #fff; border-radius: 24px;
+      box-shadow: 0 14px 45px rgba(30, 55, 85, .16);
     }
     .top {
-      padding: 34px 24px 28px; text-align: center; color: white;
-      background: linear-gradient(135deg, #75112e, #a51d46);
+      padding: 28px 24px 26px; text-align: center; color: white;
+      background: linear-gradient(135deg, #06477f, #0875bd);
+      border-top: 7px solid #e31b54;
     }
-    .monogram {
-      width: 82px; height: 82px; margin: 0 auto 16px;
-      border: 2px solid rgba(255,255,255,.8); border-radius: 50%;
-      display: grid; place-items: center; font-size: 27px; font-weight: 700;
-      background: rgba(255,255,255,.13);
+    .avatar {
+      width: 142px; height: 142px; object-fit: cover; object-position: center 28%;
+      border-radius: 50%; border: 5px solid white; margin: 0 auto 15px;
+      display: block; box-shadow: 0 5px 18px rgba(0,0,0,.2);
     }
-    h1 { margin: 0; font-size: 23px; letter-spacing: .3px; }
-    .role { margin: 10px 0 4px; font-size: 16px; font-weight: 700; }
-    .org { margin: 0; font-size: 14px; opacity: .92; }
-    .details { padding: 25px 24px 10px; }
+    h1 { margin: 0; font-size: 22px; letter-spacing: .2px; }
+    .role { margin: 9px 0 4px; font-size: 15px; font-weight: 700; }
+    .org { margin: 0; font-size: 13px; opacity: .94; }
+    .username { display: inline-block; margin-top: 12px; padding: 6px 13px;
+      border: 1px solid rgba(255,255,255,.65); border-radius: 20px;
+      font-size: 13px; letter-spacing: .3px; }
+    .details { padding: 22px 24px 8px; }
     .item { display: flex; gap: 14px; align-items: flex-start; padding: 13px 0; border-bottom: 1px solid #edf0f3; }
     .item:last-child { border-bottom: 0; }
-    .ico { width: 38px; height: 38px; flex: 0 0 38px; border-radius: 12px; display: grid; place-items: center; background: #f8eaf0; color: #8b1538; font-size: 18px; }
-    .label { color: #77808c; font-size: 12px; margin-bottom: 4px; }
+    .ico { width: 38px; height: 38px; flex: 0 0 38px; border-radius: 12px;
+      display: grid; place-items: center; background: #e8f3fb; color: #07549A; font-size: 18px; }
+    .label { color: #77808c; font-size: 11px; margin-bottom: 4px; font-weight: 700; }
     .value { font-size: 15px; line-height: 1.45; overflow-wrap: anywhere; }
-    a { color: #8b1538; text-decoration: none; }
-    .actions { padding: 8px 24px 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .btn { display: block; text-align: center; padding: 14px 10px; border-radius: 12px; font-weight: 700; font-size: 14px; background: #8b1538; color: #fff; }
-    .btn.secondary { color: #8b1538; background: #f8eaf0; }
+    a { color: #07549A; text-decoration: none; }
+    .actions { padding: 8px 24px 25px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .btn { display: block; text-align: center; padding: 14px 10px; border-radius: 12px;
+      font-weight: 700; font-size: 14px; background: #07549A; color: #fff; }
+    .btn.secondary { color: #07549A; background: #e8f3fb; }
     footer { text-align: center; padding: 0 20px 22px; color: #8a929d; font-size: 11px; }
-    @media (max-width: 360px) { h1 { font-size: 20px; } .actions { grid-template-columns: 1fr; } }
+    @media (max-width: 360px) { h1 { font-size: 19px; } .actions { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
   <main class="card">
     <header class="top">
-      <div class="monogram">NH</div>
+      <img class="avatar" src="./avatar.jpg" alt="Ảnh đại diện PHẠM THỊ HÔNG NHUNG">
       <h1>PHẠM THỊ HÔNG NHUNG</h1>
       <p class="role">PPGD ĐÔ THÀNH</p>
       <p class="org">VIETINBANK – CHI NHÁNH 3 TP.HCM</p>
+      <div class="username">User: pth.nhung</div>
     </header>
     <section class="details" aria-label="Thông tin liên hệ">
       <div class="item"><div class="ico">☎</div><div><div class="label">ĐIỆN THOẠI</div><div class="value"><a href="tel:+84989546639">0989 546 639</a></div></div></div>
@@ -65,7 +71,7 @@
       <a class="btn secondary" href="mailto:pth.nhung@vietinbank.vn">Gửi email</a>
       <a class="btn secondary" href="./contact.vcf" download="Pham-Thi-Hong-Nhung.vcf" style="grid-column:1/-1">＋ Lưu vào danh bạ</a>
     </section>
-    <footer>Danh thiếp điện tử • Có thể mở bằng trình duyệt trên điện thoại</footer>
+    <footer>Danh thiếp điện tử • Mở bằng trình duyệt trên điện thoại</footer>
   </main>
 </body>
 </html>
